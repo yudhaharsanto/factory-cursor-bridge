@@ -1,0 +1,16 @@
+{
+  "custom_models": [
+    {
+      "model": "claude-opus-4.6",
+      "model_display_name": "Claude Opus 4.6 (localhost:1430)",
+      "base_url": "http://localhost:1430/v1",
+      "api_key": "API_KEY",
+      "provider": "openai",
+      "supports_images": true,
+      "extra_args": {
+        "reasoning_effort": "high",
+        "max_tokens": 4096
+      }
+    }
+  ]
+}
